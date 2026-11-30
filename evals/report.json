@@ -2,27 +2,8 @@
  "cases": 56,
  "skills": 28,
  "covered": 28,
- "accuracy": 0.9464,
- "confusion": [
-  {
-   "text": "官网想做百度搜索优化",
-   "expect": "baidu-seo-cn",
-   "pred": "ai-visibility-cn",
-   "expect_score": 0.333
-  },
-  {
-   "text": "审核一下这个落地页哪里劝退用户",
-   "expect": "landing-page-audit-cn",
-   "pred": "ab-test-analyzer-cn",
-   "expect_score": 0.214
-  },
-  {
-   "text": "帮我写一篇公众号文章",
-   "expect": "wechat-article-writer",
-   "pred": "content-repurposer-cn",
-   "expect_score": 0.444
-  }
- ],
+ "accuracy": 1.0,
+ "confusion": [],
  "results": [
   {
    "text": "这两版素材哪版效果更好，帮我做个显著性分析",
@@ -118,9 +99,9 @@
   {
    "text": "官网想做百度搜索优化",
    "expect": "baidu-seo-cn",
-   "pred": "ai-visibility-cn",
-   "score": 0.444,
-   "ok": false
+   "pred": "baidu-seo-cn",
+   "score": 0.667,
+   "ok": true
   },
   {
    "text": "10 万预算怎么分到巨量和腾讯",
@@ -272,9 +253,9 @@
   {
    "text": "审核一下这个落地页哪里劝退用户",
    "expect": "landing-page-audit-cn",
-   "pred": "ab-test-analyzer-cn",
-   "score": 0.214,
-   "ok": false
+   "pred": "landing-page-audit-cn",
+   "score": 0.571,
+   "ok": true
   },
   {
    "text": "帮我策划一场直播带货",
@@ -377,9 +358,9 @@
   {
    "text": "帮我写一篇公众号文章",
    "expect": "wechat-article-writer",
-   "pred": "content-repurposer-cn",
-   "score": 0.667,
-   "ok": false
+   "pred": "wechat-article-writer",
+   "score": 0.778,
+   "ok": true
   },
   {
    "text": "写个公众号推文，标题要吸引人",
